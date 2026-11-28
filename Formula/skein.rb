@@ -3,7 +3,7 @@
 # release of teze-ltd/skein-skills, then update url and sha256 here and copy
 # the file to the tap.
 class Skein < Formula
-  desc "Skein's vault engine for people and agents: notes, boards, folders, exports, MCP"
+  desc "Vault engine for people and agents: notes, boards, folders, exports, MCP"
   homepage "https://github.com/teze-ltd/skein-skills"
   url "https://github.com/teze-ltd/skein-skills/releases/download/v0.1.3/skein-0.1.3-macos.zip"
   sha256 "0893d2d8c77931ffc198bb84bfc139692d8c422d53bc51c63bad4227f82eae1c"
