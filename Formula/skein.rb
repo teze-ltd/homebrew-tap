@@ -1,8 +1,8 @@
 class Skein < Formula
   desc "Skein's vault engine for people and agents: renames that keep links, backlinks, MCP"
   homepage "https://github.com/teze-ltd/skein-skills"
-  url "https://github.com/teze-ltd/skein-skills/releases/download/v0.1.0/skein-0.1.0-macos.zip"
-  sha256 "6b08b5eaa08da34093cc26bd8ea1dd7ea2e548049697a590ac4abf935da3a2c3"
+  url "https://github.com/teze-ltd/skein-skills/releases/download/v0.1.1/skein-0.1.1-macos.zip"
+  sha256 "a5e37a20c785e44aea7d39224f0202f5f8ceac98e558f3d0ea34b95ded71da02"
 
   depends_on macos: :sonoma
 
