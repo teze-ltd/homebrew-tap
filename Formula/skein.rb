@@ -5,8 +5,8 @@
 class Skein < Formula
   desc "Vault engine for people and agents: notes, boards, folders, exports, MCP"
   homepage "https://github.com/teze-ltd/skein-skills"
-  url "https://github.com/teze-ltd/skein-skills/releases/download/v0.1.4/skein-0.1.4-macos.zip"
-  sha256 "9d3cb23c4e019d16855f3806e96d08b48aa80e8471a8a5fc217dfd1c122971b1"
+  url "https://github.com/teze-ltd/skein-skills/releases/download/v0.2.0/skein-0.2.0-macos.zip"
+  sha256 "623136f8db5c06b17dd68eff17e0b34f8a7e498716bd5395d5c6f63924728b3c"
 
   depends_on macos: :sonoma
 
